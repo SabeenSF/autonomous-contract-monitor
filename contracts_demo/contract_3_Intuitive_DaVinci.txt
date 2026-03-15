@@ -1,0 +1,54 @@
+SURGICAL ROBOTICS SYSTEM SUPPLY AGREEMENT
+
+Between: Intuitive Surgical, Inc. ("Supplier")
+And: Academic Medical Center ("Customer")
+Date: March 1, 2021
+
+1. PRODUCTS
+da Vinci Xi Surgical System, EndoWrist instruments, training, 24/7 support
+
+2. TERM
+7 years (expires March 1, 2028)
+Auto-renewal: 3-year periods with 365 days notice for non-renewal
+
+3. PRICING
+- System lease: $1.8M per year per system
+- Instruments per procedure: $3,200 (consumables)
+- Maintenance and support: $180,000 per year
+- Payment: Net 60 days
+- Annual increase: 4.5% compounding
+
+4. VOLUME
+- Minimum 400 robotic procedures per year
+- Below minimum penalty: $3,500 per procedure shortfall
+- Volume incentives at 600+ procedures: 2% discount
+
+5. EXCLUSIVITY
+100% exclusivity - no competing robotic surgical systems allowed.
+Post-termination: 4-year non-compete clause.
+
+6. TERMINATION
+- Supplier only: 30 days for non-payment
+- Customer: material breach only, 120 days cure
+- NO termination for convenience for Customer
+
+7. DATA OWNERSHIP
+All surgical data and video owned by Supplier.
+Unrestricted use for research, training, marketing, outcomes analysis.
+Customer has NO data ownership rights.
+
+8. COMPLIANCE
+Supplier maintains all FDA and regulatory approvals.
+Customer liable for all clinical and regulatory compliance.
+
+9. IP AND INNOVATIONS
+All improvements/innovations belong to Supplier.
+Customer cannot modify or repair equipment.
+
+10. CRITICAL RISKS
+- Highest cost commitment ($1.8M annually)
+- Most restrictive exclusivity and non-compete
+- No termination for convenience
+- Supplier controls all data
+- Price escalation at 4.5% (highest of three)
+- 7-year term with auto-renewal (longest commitment)
